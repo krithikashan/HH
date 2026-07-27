@@ -1,0 +1,3 @@
+Hello node.js! This is written using writefile.
+This line is appended to the file.
+This line is appended to the file.
